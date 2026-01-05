@@ -122,13 +122,13 @@ Ask questions about the dataset. Type 'exit' to quit.
 ---
 
 ## Example Chatbot Questions
-
+```text
 How many rows and columns are there in the dataset?
 Which columns are numeric?
 Which columns have missing values?
 Are there any anomalies in sales?
 Give me a summary of the dataset
-
+```
 
 ## Streamlit Web Chatbot (Optional)
 
