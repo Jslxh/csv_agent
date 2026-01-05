@@ -140,5 +140,5 @@ Open in browser: http://localhost:8501
 ```
 Note: Web usage may be affected by Gemini API rate limits.
 
-
+If the chatbot shows “quota exceeded”, wait a minute or use a fresh API key.
 
